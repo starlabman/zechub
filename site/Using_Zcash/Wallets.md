@@ -579,16 +579,16 @@
 
 ---
 
- ## [Cupcake Wallet](https://cupcakewallet.com/)
- ![logo](/content-images/wallets/Cupcake Wallet.webp "Cupcake Wallet")
- - Source Code: https://github.com/cake-tech/cupcake
- - Devices: Mobile | Hardware
- - Operating System: Android | iOS
- - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing
- - Pools: Transparent | Sapling | Orchard | Ironwood
- - Features: Self-Custodial | Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
- - NU7: Ready
- - Source: Open Source
+## [Cupcake Wallet](https://cupcakewallet.com/)
+![logo](/content-images/wallets/Cupcake Wallet.webp "Cupcake Wallet")
+- Source Code: https://github.com/cake-tech/cupcake
+- Devices: Mobile | Hardware
+- Operating System: Android | iOS
+- Wallet Support: Seed Phrase | Offline Signing | Self-Custodial
+- Pools: Transparent | Sapling | Orchard | Ironwood
+- Features: Offline Signing | Cold Storage | Shielded Transactions | On-Demand Shielding | QR Code Communication
+- NU7: Compatible
+- Source: Open Source
 
 ---
 
