@@ -593,25 +593,26 @@
 ---
 
 ## [Wizard Wallet](https://wizardwallet.app/)
- ![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
- - Devices: Mobile | Desktop
- - Operating System: Android | iOS | macOS
- - Wallet Support: 24-Word Recovery Phrase | Self-Custodial | Secure Key Storage
- - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
- - NU7: Not Verified
- - Stage: Beta
- - Source: Closed Source
+![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
+- Source Code: https://github.com/principlezerolabs/wizard
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | macOS
+- Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial
+- Pools: Transparent | Shielded (Pool Specification Not Disclosed)
+- Features: Shielded Transactions | Payment Request | QR Payments | ZNS Names | Transaction Notifications | Biometric Authentication
+- NU7: Not Verified
+- Stage: Beta
+- Source: Open Source
 
 ---
 
 ## [ShapeShift](https://shapeshift.com/)
- ![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
- - Source Code: https://github.com/ShapeShift/web
- - Devices: Web | Mobile
- - Operating System: Web Browser | Android | iOS
- - Wallet Support: Self-Custodial Wallet | Hardware Wallet Integration
- - Pools: Transparent | Shielded (Sapling)
- - Features: Self-Custodial | Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
- - NU7: Not Verified
- - Source: Open Source
+![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
+- Source Code: https://github.com/ShapeShift/web
+- Devices: Web | Mobile
+- Operating System: Browser | Android | iOS
+- Wallet Support: Hardware | Ledger | Trezor | Self-Custodial
+- Pools: Transparent | Shielded (Sapling)
+- Features: Multi Coin | Swaps | NEAR Intents | Shielded Transactions
+- NU7: Not Verified
+- Source: Open Source
